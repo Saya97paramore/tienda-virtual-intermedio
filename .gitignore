@@ -1,0 +1,25 @@
+# Base de datos
+db.sqlite3
+
+# Archivos de media subidos
+media/
+
+# Archivos estáticos generados
+staticfiles/
+
+# Entorno virtual
+.venv/
+env/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
